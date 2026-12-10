@@ -1,0 +1,19 @@
+# Word Search Grid Maker — dependencies
+#
+# This project uses Python's standard library only.
+# No third-party packages are required.
+#
+# Standard library modules used:
+#   tkinter   – GUI framework (bundled with Python on Windows/macOS/Linux)
+#   random    – random letter generation
+#   string    – ASCII letter constants
+#   os        – temporary file path handling
+#   tempfile  – creating a temporary HTML file for printing
+#   webbrowser – opening the print-friendly HTML in the default browser
+#
+# To run the app:
+#   python app.py
+#
+# To run the tests:
+#   python test_logic.py
+#   (or: python -m pytest test_logic.py -v  if pytest is installed)
